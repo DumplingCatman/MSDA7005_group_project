@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+scipy>=1.11
+statsmodels>=0.14
+# Only needed for the optional raw-data cleaning step (python run_all.py --clean):
+# pyreadstat>=1.2
+# pyarrow>=15.0

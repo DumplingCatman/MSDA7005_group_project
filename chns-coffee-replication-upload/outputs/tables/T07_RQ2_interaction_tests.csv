@@ -1,0 +1,6 @@
+﻿test,statistic,df,p_value
+Overall likelihood-ratio test (interaction terms),31.6982,14,0.0044
+Joint Wald: income x age group,0.4890,2,0.7831
+Joint Wald: education x age group,0.9146,2,0.6330
+Joint Wald: urban x age group,10.0463,2,0.0066
+Joint Wald: occupation x age group,15.6031,8,0.0484

@@ -1,0 +1,22 @@
+﻿age_group,predictor,key,odds_ratio,ci_low,ci_high,p_value,n_obs
+18-34,Income (per 1 SD),income,1.4758,1.2858,1.6940,0.0000,16893
+18-34,Education (per level),edu,1.6916,1.4823,1.9306,0.0000,16893
+18-34,Urban vs Rural,urban,1.4724,1.2162,1.7824,0.0001,16893
+18-34,White-collar vs Manual,white,1.2094,0.9277,1.5766,0.1599,16893
+18-34,Services vs Manual,service,1.0762,0.8081,1.4333,0.6155,16893
+18-34,Agriculture vs Manual,agri,0.3056,0.1936,0.4825,0.0000,16893
+18-34,Other/not working vs Manual,other,1.0041,0.7781,1.2959,0.9746,16893
+35-54,Income (per 1 SD),income,1.6383,1.4383,1.8661,0.0000,29125
+35-54,Education (per level),edu,1.6859,1.4930,1.9038,0.0000,29125
+35-54,Urban vs Rural,urban,1.8748,1.5062,2.3336,0.0000,29125
+35-54,White-collar vs Manual,white,1.8961,1.4232,2.5262,0.0000,29125
+35-54,Services vs Manual,service,1.2052,0.8467,1.7156,0.3001,29125
+35-54,Agriculture vs Manual,agri,0.3811,0.2363,0.6146,0.0001,29125
+35-54,Other/not working vs Manual,other,1.4588,1.0822,1.9664,0.0132,29125
+55+,Income (per 1 SD),income,1.7249,1.3240,2.2470,0.0001,21379
+55+,Education (per level),edu,1.7403,1.4927,2.0290,0.0000,21379
+55+,Urban vs Rural,urban,2.2222,1.5042,3.2828,0.0001,21379
+55+,White-collar vs Manual,white,0.6785,0.3406,1.3519,0.2701,21379
+55+,Services vs Manual,service,0.4080,0.1501,1.1091,0.0789,21379
+55+,Agriculture vs Manual,agri,0.3494,0.1456,0.8387,0.0186,21379
+55+,Other/not working vs Manual,other,0.6389,0.3401,1.2003,0.1638,21379

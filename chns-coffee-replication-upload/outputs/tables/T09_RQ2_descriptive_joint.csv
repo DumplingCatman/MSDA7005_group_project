@@ -1,0 +1,16 @@
+﻿stratifier,category,18-34,n_18-34,35-54,n_35-54,55+,n_55+,All,n_All
+Household income quartile,Q1 (lowest),0.9,4912,0.34,6698,0.21,5240,0.46,16850
+Household income quartile,Q2,1.96,4754,1.03,7295,0.33,4805,1.09,16854
+Household income quartile,Q3,4.57,4072,1.87,7649,0.8,5123,2.2,16844
+Household income quartile,Q4 (highest),12.87,3155,6.2,7483,3.04,6211,6.29,16849
+Education,Primary or below,0.84,3471,0.41,11244,0.28,14930,0.39,29645
+Education,Junior high,1.97,7622,1.45,9931,2.13,3423,1.75,20976
+Education,Senior high,5.94,4330,4.57,6410,3.81,2231,4.9,12971
+Education,College or above,19.93,1470,14.42,1540,7.17,795,15.03,3805
+Occupation (5 groups),White-collar / manager,12.2,2328,8.03,4596,5.26,761,9.02,7685
+Occupation (5 groups),Service,5.56,1620,2.64,2465,1.04,576,3.45,4661
+Occupation (5 groups),Manual worker,3.82,3638,1.98,4502,2.8,500,2.8,8640
+Occupation (5 groups),Agriculture / fishery,0.44,5440,0.23,10808,0.19,5380,0.27,21628
+Occupation (5 groups),Other / not working,4.97,3867,2.32,6754,1.32,14162,2.16,24783
+Residence,Rural,2.57,11960,0.93,19855,0.35,13000,1.2,44815
+Residence,Urban,8.55,4933,5.62,9270,2.52,8379,5.11,22582

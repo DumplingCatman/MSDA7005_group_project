@@ -1,0 +1,36 @@
+RQ1: correlates of coffee consumption (N = 67397, drinkers = 1691)
+
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:             coffee_use   No. Observations:                67397
+Model:                          Logit   Df Residuals:                    67376
+Method:                           MLE   Df Model:                           20
+Date:                Wed, 16 Dec 2026   Pseudo R-squ.:                  0.2179
+Time:                        17:13:11   Log-Likelihood:                -6180.0
+converged:                       True   LL-Null:                       -7901.4
+Covariance Type:              cluster   LLR p-value:                     0.000
+==============================================================================================================
+                                                 coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------
+Intercept                                     -8.5361      0.487    -17.519      0.000      -9.491      -7.581
+C(edu, Treatment(reference=1))[T.2]            0.6387      0.126      5.065      0.000       0.392       0.886
+C(edu, Treatment(reference=1))[T.3]            1.1444      0.133      8.576      0.000       0.883       1.406
+C(edu, Treatment(reference=1))[T.4]            1.6424      0.151     10.887      0.000       1.347       1.938
+C(occup, Treatment(reference=4))[T.1]          1.5286      0.193      7.928      0.000       1.151       1.906
+C(occup, Treatment(reference=4))[T.2]          1.1926      0.194      6.147      0.000       0.812       1.573
+C(occup, Treatment(reference=4))[T.3]          1.1325      0.192      5.892      0.000       0.756       1.509
+C(occup, Treatment(reference=4))[T.5]          1.4557      0.204      7.132      0.000       1.056       1.856
+C(occup, Treatment(reference=4))[T.6]          1.5238      0.207      7.369      0.000       1.119       1.929
+C(occup, Treatment(reference=4))[T.7]          0.6546      0.208      3.152      0.002       0.248       1.062
+C(occup, Treatment(reference=4))[T.8]          1.3219      0.223      5.935      0.000       0.885       1.758
+C(WAVE, Treatment(reference=1993))[T.1997]    -0.5562      0.238     -2.336      0.019      -1.023      -0.090
+C(WAVE, Treatment(reference=1993))[T.2000]    -0.2785      0.251     -1.111      0.266      -0.770       0.213
+C(WAVE, Treatment(reference=1993))[T.2004]     0.0653      0.214      0.305      0.761      -0.355       0.485
+C(WAVE, Treatment(reference=1993))[T.2006]    -0.0071      0.175     -0.040      0.968      -0.350       0.336
+C(WAVE, Treatment(reference=1993))[T.2009]     0.2377      0.199      1.197      0.231      -0.151       0.627
+C(WAVE, Treatment(reference=1993))[T.2011]     0.6857      0.196      3.499      0.000       0.302       1.070
+log_income                                     0.4471      0.054      8.275      0.000       0.341       0.553
+urban                                          0.5861      0.126      4.669      0.000       0.340       0.832
+age                                           -0.0387      0.003    -13.119      0.000      -0.044      -0.033
+female                                         0.0657      0.056      1.183      0.237      -0.043       0.175
+==============================================================================================================
